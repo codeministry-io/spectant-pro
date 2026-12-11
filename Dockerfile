@@ -1,6 +1,6 @@
 # The site is built in CI (bun run verify); the image only ships the static output.
 # The official image moved from nginxinc/ to nginx/ with 1.31.7; nginxinc/ gets no new releases.
-FROM nginx/nginx-unprivileged:1.31.10-alpine@sha256:0b6e0a5899ea3f5f9cb08ffa346501ffce05bc2e7b88f45e1289386667eaaf97
+FROM nginx/nginx-unprivileged:1.31.11-alpine@sha256:0f745d7ec5cb09d75655840bbb697623f07feff3a35c5d9125c2275639c5bf55
 # CVE-2026-86144: the 1.31.9 image still ships libxml2 2.13.9-r2, Alpine 3.24 has the fix in r3.
 # Drop these three lines once the base image already contains it.
 USER root
