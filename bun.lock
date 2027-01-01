@@ -13,7 +13,7 @@
         "@tailwindcss/vite": "4.3.5",
         "astro": "7.5.5",
         "daisyui": "5.8.3",
-        "lucide-static": "1.97.0",
+        "lucide-static": "1.98.0",
         "react": "19.3.1",
         "react-dom": "19.3.1",
         "sharp": "0.35.6",
@@ -527,7 +527,7 @@
 
     "lru-cache": ["lru-cache@11.6.8", "", {}, "sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA=="],
 
-    "lucide-static": ["lucide-static@1.97.0", "", {}, "sha512-7wm+LtQyc8zgtUk8aLjsEizjAj1wEwOjz1wPXkyJulrKFEcWXuvub2DvKUCyAvXqKhMCb/FEA9XST538kpDM7A=="],
+    "lucide-static": ["lucide-static@1.98.0", "", {}, "sha512-YNi1OLXN9j9iYeM/m+FjxvgR/JAij/WTh6VSvyer1ELrvx3bNG+FzeRrqzDLucpE+2k5MLRY5e14YeUK9jtvAg=="],
 
     "magic-string": ["magic-string@1.5.3", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w=="],
 
